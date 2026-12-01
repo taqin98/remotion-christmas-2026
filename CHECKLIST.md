@@ -16,7 +16,7 @@ Progres pengerjaan `remotion-christmas-2026`. Strategi eksekusi disusun agar **N
 | Niche 5 — Sale & Promo Overlays (`M13`–`M15`) | 18 klip | `[x]` Kode & visual check selesai |
 | Niche 6 — Stage LED & `2027` Party VJ Loops (`M16`–`M18`) | 18 klip | `[x]` Kode & visual check selesai |
 | Niche 7 — Cozy Winter, Aurora & Embers (`M19`–`M21`) | 18 klip | `[x]` Kode & visual check selesai |
-| Niche 8 — Luxury Champagne, Silk & Candlelight (`M22`–`M24`) | 18 klip | `[ ]` Belum dikerjakan |
+| Niche 8 — Luxury Champagne, Silk & Candlelight (`M22`–`M24`) | 18 klip | `[x]` Kode & visual check selesai |
 | Sync ke MacBook Pro M1, Full 4K Render, QA & Upload | 144 klip | `[ ]` Belum dikerjakan |
 
 ---
@@ -36,19 +36,17 @@ Progres pengerjaan `remotion-christmas-2026`. Strategi eksekusi disusun agar **N
 - [x] **Niche 5 — Sale & Promo Overlays (`M13`–`M15`, 18 klip Alpha + Green Screen)**: `HolidayLowerThirdMaster.tsx`, `PromoBadgeMaster.tsx`, `RibbonBannerMaster.tsx` terverifikasi `typecheck`, still check visual, & `render:dry --niche=5`.
 - [x] **Niche 6 — Stage LED & `2027` Party VJ Loops (`M16`–`M18`, 18 klip)**: `GoldTunnelMaster.tsx`, `LaserGrid2027Master.tsx`, `BeatRingsMaster.tsx` terverifikasi `typecheck`, still check visual, & `render:dry --niche=6`.
 - [x] **Niche 7 — Cozy Winter, Aurora & Embers (`M19`–`M21`, 18 klip)**: `AuroraSnowMaster.tsx`, `EmberGlowMaster.tsx`, `WinterNightSkyMaster.tsx` terverifikasi `typecheck`, still check visual, & `render:dry --niche=7`.
+- [x] **Niche 8 — Luxury Champagne, Silk & Candlelight (`M22`–`M24`, 18 klip)**: `ChampagneCausticsMaster.tsx`, `VelvetSilkMaster.tsx`, `StarlightOrbsMaster.tsx` terverifikasi `typecheck`, still check visual, full `export:csv`, & `render:dry` (seluruh `144` klip).
 
 ---
 
 ## 2. Belum Dikerjakan (`[ ]`)
 
-### 2.1 Implementasi Komposisi Visual (Prioritas Launch Cepat)
-- [ ] **Niche 8 — Luxury Champagne, Silk & Candlelight (`M22`–`M24`, 18 klip)**: `ChampagneCaustics`, `VelvetSilk`, `StarlightOrbs`.
-
-### 2.2 Render Batch 4K per Niche (MacBook Pro M1)
+### 2.1 Render Batch 4K per Niche (MacBook Pro M1)
 - [ ] Render Niche 1 & 2 dulu (`node scripts/render-batch.mjs --niche=1 --skip-existing` & `--niche=2`) lalu langsung upload batch pertama.
 - [ ] Render Niche 3–8 secara bertahap (`--niche=3` s/d `--niche=8`).
 
-### 2.3 QA & Upload ke Microstock Agency
+### 2.2 QA & Upload ke Microstock Agency
 - [ ] Uji loop seamless 4K, transparansi `_alp.mov` (Niche 2 & 5), dan chroma key `#00FF00` (`_gs.mp4`).
 - [ ] Upload `144` klip + `dist/metadata/adobe_stock_upload.csv` ke **Adobe Stock** (`144` listing).
 - [ ] Upload `144` klip + `dist/metadata/shutterstock_upload.csv` ke **Shutterstock** (`144` listing).

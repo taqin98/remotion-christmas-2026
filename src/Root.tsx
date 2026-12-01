@@ -1,7 +1,5 @@
 import React from 'react';
 import { Composition, Folder } from 'remotion';
-import { masterCompositionSchema } from './config/masterRegistry';
-import { MasterScaffold } from './compositions/MasterScaffold';
 import {
   Countdown2027Master,
   countdown2027Schema,
@@ -58,6 +56,14 @@ import {
   WinterNightSkyMaster,
   winterNightSkySchema,
 } from './compositions/niche7';
+import {
+  ChampagneCausticsMaster,
+  champagneCausticsSchema,
+  StarlightOrbsMaster,
+  starlightOrbsSchema,
+  VelvetSilkMaster,
+  velvetSilkSchema,
+} from './compositions/niche8';
 
 const calculateMasterMetadata = ({
   props,
@@ -571,8 +577,8 @@ export const RemotionRoot: React.FC = () => {
       <Folder name="Niche-8-Luxury-Candlelight">
         <Composition
           id="M22-ChampagneCaustics"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={ChampagneCausticsMaster}
+          schema={champagneCausticsSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -586,12 +592,15 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            causticScale: 3.4,
+            softness: 0.65,
+            shimmerLevel: 0.8,
           }}
         />
         <Composition
           id="M23-VelvetSilk"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={VelvetSilkMaster}
+          schema={velvetSilkSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -605,12 +614,15 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            foldCount: 2.5,
+            sheenIntensity: 0.6,
+            drapeAngle: 18,
           }}
         />
         <Composition
           id="M24-StarlightOrbs"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={StarlightOrbsMaster}
+          schema={starlightOrbsSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -624,6 +636,9 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            orbCount: 16,
+            haloSoftness: 0.82,
+            warmRays: true,
           }}
         />
       </Folder>
