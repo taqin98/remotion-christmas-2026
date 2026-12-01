@@ -1,7 +1,7 @@
 {
   "projectName": "remotion-christmas-2026",
   "catalogFile": "catalog.md",
-  "expectedClipCount": 174,
+  "expectedClipCount": 204,
   "niches": {
     "1": "Niche-1-NewYear-2027",
     "2": "Niche-2-Holiday-Overlays",
@@ -11,7 +11,8 @@
     "6": "Niche-6-Party-VJ-2027",
     "7": "Niche-7-Winter-Ambient",
     "8": "Niche-8-Luxury-Candlelight",
-    "9": "Niche-9-Holiday-Decor-Motion"
+    "9": "Niche-9-Holiday-Decor-Motion",
+    "10": "Niche-10-Holiday-Diorama-Craft"
   },
   "masters": {
     "M01": {
@@ -242,6 +243,46 @@
       "compositionId": "M29-GoldenSpiralTree",
       "displayName": "Luminous Golden Spiral Christmas Tree",
       "niche": 9,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M30": {
+      "compositionId": "M30-SnowGlobeDiorama",
+      "displayName": "Sculptural Holiday Snow Globe Diorama",
+      "niche": 10,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M31": {
+      "compositionId": "M31-MidnightClockwork",
+      "displayName": "New Year Midnight Skeleton Clockwork",
+      "niche": 10,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M32": {
+      "compositionId": "M32-CrystalMandala",
+      "displayName": "Luminous Winter Crystal Kaleidoscope",
+      "niche": 10,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M33": {
+      "compositionId": "M33-PaperCutVillage",
+      "displayName": "Layered Paper Cut Winter Village",
+      "niche": 10,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M34": {
+      "compositionId": "M34-CometArcSky",
+      "displayName": "Shooting Star Comet Arc Sky",
+      "niche": 10,
       "fps": 30,
       "durationInFrames": 450,
       "isOverlayNiche": false

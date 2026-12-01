@@ -77,6 +77,18 @@ import {
   HangingStarsMaster,
   hangingStarsSchema,
 } from './compositions/niche9';
+import {
+  CometArcSkyMaster,
+  cometArcSkySchema,
+  CrystalMandalaMaster,
+  crystalMandalaSchema,
+  MidnightClockworkMaster,
+  midnightClockworkSchema,
+  PaperCutVillageMaster,
+  paperCutVillageSchema,
+  SnowGlobeDioramaMaster,
+  snowGlobeDioramaSchema,
+} from './compositions/niche10';
 
 const calculateMasterMetadata = ({
   props,
@@ -770,6 +782,123 @@ export const RemotionRoot: React.FC = () => {
             ribbonStyle: 'goldRibbon' as const,
             particleCount: 240,
             glowIntensity: 1.1,
+          }}
+        />
+      </Folder>
+      <Folder name="Niche-10-Holiday-Diorama-Craft">
+        <Composition
+          id="M30-SnowGlobeDiorama"
+          component={SnowGlobeDioramaMaster}
+          schema={snowGlobeDioramaSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M30',
+            variantKey: 'm30a',
+            theme: 'nordicFrost' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+            globeAlign: 'right' as const,
+            sceneStyle: 'pineCabin' as const,
+            snowDensity: 80,
+            glassGlow: 1.0,
+          }}
+        />
+        <Composition
+          id="M31-MidnightClockwork"
+          component={MidnightClockworkMaster}
+          schema={midnightClockworkSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M31',
+            variantKey: 'm31a',
+            theme: 'midnight2027' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+            dialAlign: 'right' as const,
+            gearDensity: 'skeleton' as const,
+            handMotion: 'sweep' as const,
+            glowIntensity: 1.0,
+          }}
+        />
+        <Composition
+          id="M32-CrystalMandala"
+          component={CrystalMandalaMaster}
+          schema={crystalMandalaSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M32',
+            variantKey: 'm32a',
+            theme: 'nordicFrost' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+            symmetryFold: '12' as const,
+            prismStyle: 'frostPrism' as const,
+            ringLayers: 4,
+            glowIntensity: 1.05,
+          }}
+        />
+        <Composition
+          id="M33-PaperCutVillage"
+          component={PaperCutVillageMaster}
+          schema={paperCutVillageSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M33',
+            variantKey: 'm33a',
+            theme: 'nordicFrost' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+            moonStyle: 'fullMoon' as const,
+            villageStyle: 'nordicCabins' as const,
+            snowDensity: 110,
+            warmWindows: true,
+          }}
+        />
+        <Composition
+          id="M34-CometArcSky"
+          component={CometArcSkyMaster}
+          schema={cometArcSkySchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M34',
+            variantKey: 'm34a',
+            theme: 'midnight2027' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+            arcCount: 3,
+            starPosition: 'topRight' as const,
+            trailStyle: 'goldComet' as const,
+            sparkleDensity: 48,
           }}
         />
       </Folder>

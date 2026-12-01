@@ -625,5 +625,125 @@
     "ribbonStyle": "frostCrystal",
     "particleCount": 220,
     "glowIntensity": 1
+  },
+  "m30a": {
+    "masterId": "M30",
+    "theme": "nordicFrost",
+    "globeAlign": "right",
+    "sceneStyle": "pineCabin",
+    "snowDensity": 80,
+    "glassGlow": 1
+  },
+  "m30b": {
+    "masterId": "M30",
+    "theme": "midnight2027",
+    "globeAlign": "center",
+    "sceneStyle": "starSpire",
+    "snowDensity": 95,
+    "glassGlow": 1.15
+  },
+  "m30c": {
+    "masterId": "M30",
+    "theme": "crimsonGold",
+    "globeAlign": "left",
+    "sceneStyle": "nordicVillage",
+    "snowDensity": 85,
+    "glassGlow": 1.05
+  },
+  "m31a": {
+    "masterId": "M31",
+    "theme": "midnight2027",
+    "dialAlign": "right",
+    "gearDensity": "skeleton",
+    "handMotion": "sweep",
+    "glowIntensity": 1
+  },
+  "m31b": {
+    "masterId": "M31",
+    "theme": "crimsonGold",
+    "dialAlign": "left",
+    "gearDensity": "ornate",
+    "handMotion": "ticking",
+    "glowIntensity": 1.15
+  },
+  "m31c": {
+    "masterId": "M31",
+    "theme": "nordicFrost",
+    "dialAlign": "center",
+    "gearDensity": "minimal",
+    "handMotion": "sweep",
+    "glowIntensity": 0.95
+  },
+  "m32a": {
+    "masterId": "M32",
+    "theme": "nordicFrost",
+    "symmetryFold": "12",
+    "prismStyle": "frostPrism",
+    "ringLayers": 4,
+    "glowIntensity": 1.05
+  },
+  "m32b": {
+    "masterId": "M32",
+    "theme": "midnight2027",
+    "symmetryFold": "16",
+    "prismStyle": "goldFiligree",
+    "ringLayers": 5,
+    "glowIntensity": 1.15
+  },
+  "m32c": {
+    "masterId": "M32",
+    "theme": "crimsonGold",
+    "symmetryFold": "8",
+    "prismStyle": "crimsonCathedral",
+    "ringLayers": 4,
+    "glowIntensity": 1.1
+  },
+  "m33a": {
+    "masterId": "M33",
+    "theme": "nordicFrost",
+    "moonStyle": "fullMoon",
+    "villageStyle": "nordicCabins",
+    "snowDensity": 110,
+    "warmWindows": true
+  },
+  "m33b": {
+    "masterId": "M33",
+    "theme": "emeraldPine",
+    "moonStyle": "crescent",
+    "villageStyle": "pineRidge",
+    "snowDensity": 130,
+    "warmWindows": false
+  },
+  "m33c": {
+    "masterId": "M33",
+    "theme": "crimsonGold",
+    "moonStyle": "eclipseHalo",
+    "villageStyle": "chapelHill",
+    "snowDensity": 100,
+    "warmWindows": true
+  },
+  "m34a": {
+    "masterId": "M34",
+    "theme": "midnight2027",
+    "arcCount": 3,
+    "starPosition": "topRight",
+    "trailStyle": "goldComet",
+    "sparkleDensity": 48
+  },
+  "m34b": {
+    "masterId": "M34",
+    "theme": "nordicFrost",
+    "arcCount": 4,
+    "starPosition": "topLeft",
+    "trailStyle": "frostMeteor",
+    "sparkleDensity": 56
+  },
+  "m34c": {
+    "masterId": "M34",
+    "theme": "crimsonGold",
+    "arcCount": 3,
+    "starPosition": "topCenter",
+    "trailStyle": "crimsonRibbon",
+    "sparkleDensity": 42
   }
 }
