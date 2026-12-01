@@ -18,6 +18,14 @@ import {
   SparkleDustMaster,
   sparkleDustSchema,
 } from './compositions/niche2';
+import {
+  FrostedGlassMaster,
+  frostedGlassSchema,
+  GoldenBokehMaster,
+  goldenBokehSchema,
+  RibbonRefractionMaster,
+  ribbonRefractionSchema,
+} from './compositions/niche3';
 
 const calculateMasterMetadata = ({
   props,
@@ -182,8 +190,8 @@ export const RemotionRoot: React.FC = () => {
       <Folder name="Niche-3-Bokeh-Frost">
         <Composition
           id="M07-GoldenBokeh"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={GoldenBokehMaster}
+          schema={goldenBokehSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -197,12 +205,15 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            orbCount: 42,
+            softness: 0.78,
+            colorMix: 'warmCrimson' as const,
           }}
         />
         <Composition
           id="M08-FrostedGlass"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={FrostedGlassMaster}
+          schema={frostedGlassSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -216,12 +227,15 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            fluteDensity: 20,
+            blurRadius: 0.7,
+            dispersion: 0.004,
           }}
         />
         <Composition
           id="M09-RibbonRefraction"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={RibbonRefractionMaster}
+          schema={ribbonRefractionSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -235,6 +249,9 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            waveCount: 3,
+            ribbonTwist: 1.4,
+            sheen: 0.65,
           }}
         />
       </Folder>
