@@ -1,0 +1,26 @@
+{
+  "projectName": "remotion-microstock-boilerplate",
+  "catalogFile": "catalog.md",
+  "expectedClipCount": 4,
+  "niches": {
+    "1": "Niche-1-Sample-Loops",
+    "2": "Niche-2-Sample-Overlays"
+  },
+  "masters": {
+    "M01": {
+      "compositionId": "M01-SampleLoop",
+      "niche": 1,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M02": {
+      "compositionId": "M02-SampleOverlay",
+      "niche": 2,
+      "fps": 30,
+      "durationInFrames": 180,
+      "isOverlayNiche": true
+    }
+  }
+}
+

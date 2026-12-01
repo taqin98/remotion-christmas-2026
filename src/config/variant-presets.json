@@ -1,0 +1,16 @@
+{
+  "m01a": {
+    "masterId": "M01",
+    "theme": "glassAccent",
+    "waveDensity": 3.0,
+    "flowSpeed": 1,
+    "grainStrength": 0.015
+  },
+  "m02a": {
+    "masterId": "M02",
+    "theme": "midnightDark",
+    "accentWidth": 520,
+    "cornerRadius": 28
+  }
+}
+

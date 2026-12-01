@@ -1,0 +1,37 @@
+{
+  "name": "remotion-microstock-boilerplate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reusable Remotion 4K microstock motion graphics boilerplate for Adobe Stock and Shutterstock Video",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "build": "remotion bundle src/index.ts",
+    "compositions": "remotion compositions src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "sync:metadata": "node scripts/sync-metadata.mjs",
+    "export:csv": "node scripts/export-csv.mjs",
+    "render:batch": "node scripts/render-batch.mjs",
+    "render:dry": "node scripts/render-batch.mjs --dry-run"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/bundler": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "@remotion/three": "4.0.547",
+    "@remotion/zod-types": "4.0.547",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.547",
+    "three": "^0.169.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.169.0",
+    "typescript": "^5.6.3"
+  }
+}
+
