@@ -50,6 +50,14 @@ import {
   LaserGrid2027Master,
   laserGrid2027Schema,
 } from './compositions/niche6';
+import {
+  AuroraSnowMaster,
+  auroraSnowSchema,
+  EmberGlowMaster,
+  emberGlowSchema,
+  WinterNightSkyMaster,
+  winterNightSkySchema,
+} from './compositions/niche7';
 
 const calculateMasterMetadata = ({
   props,
@@ -494,8 +502,8 @@ export const RemotionRoot: React.FC = () => {
       <Folder name="Niche-7-Winter-Ambient">
         <Composition
           id="M19-AuroraSnow"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={AuroraSnowMaster}
+          schema={auroraSnowSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -509,12 +517,15 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            curtainCount: 3,
+            snowDensity: 65,
+            waveSpeed: 1,
           }}
         />
         <Composition
           id="M20-EmberGlow"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={EmberGlowMaster}
+          schema={emberGlowSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -528,12 +539,15 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            emberCount: 85,
+            warmthBias: 0.85,
+            driftSpeed: 1,
           }}
         />
         <Composition
           id="M21-WinterNightSky"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={WinterNightSkyMaster}
+          schema={winterNightSkySchema}
           width={3840}
           height={2160}
           fps={30}
@@ -547,6 +561,9 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            starCount: 180,
+            twinkleRate: 1.4,
+            nebulaSoftness: 0.6,
           }}
         />
       </Folder>
