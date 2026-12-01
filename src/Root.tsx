@@ -2,6 +2,14 @@ import React from 'react';
 import { Composition, Folder } from 'remotion';
 import { masterCompositionSchema } from './config/masterRegistry';
 import { MasterScaffold } from './compositions/MasterScaffold';
+import {
+  Countdown2027Master,
+  countdown2027Schema,
+  FireworksGoldMaster,
+  fireworksGoldSchema,
+  Kinetic2027Master,
+  kinetic2027Schema,
+} from './compositions/niche1';
 
 const calculateMasterMetadata = ({
   props,
@@ -25,8 +33,8 @@ export const RemotionRoot: React.FC = () => {
       <Folder name="Niche-1-NewYear-2027">
         <Composition
           id="M01-Countdown2027"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={Countdown2027Master}
+          schema={countdown2027Schema}
           width={3840}
           height={2160}
           fps={30}
@@ -40,12 +48,15 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 330,
+            startNumber: 10,
+            ringStyle: 'thinArc' as const,
+            showProgressRing: true,
           }}
         />
         <Composition
           id="M02-Kinetic2027"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={Kinetic2027Master}
+          schema={kinetic2027Schema}
           width={3840}
           height={2160}
           fps={30}
@@ -59,12 +70,15 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            rows: 5,
+            slantAngle: -6,
+            shimmerStrength: 0.7,
           }}
         />
         <Composition
           id="M03-FireworksGold"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={FireworksGoldMaster}
+          schema={fireworksGoldSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -78,6 +92,9 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            burstCount: 6,
+            trailLength: 0.75,
+            sparkDensity: 140,
           }}
         />
       </Folder>

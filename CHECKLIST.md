@@ -9,7 +9,7 @@ Progres pengerjaan `remotion-christmas-2026`. Strategi eksekusi disusun agar **N
 | Bagian | Target | Status |
 | :--- | :---: | :--- |
 | Fondasi Konfigurasi, OKLCH Themes & Katalog 144 Klip | 1 setup | `[x]` Selesai |
-| Niche 1 — New Year `2027` (`M01`–`M03`) | 18 klip | `[ ]` Prioritas 1 (Upload Batch Awal) |
+| Niche 1 — New Year `2027` (`M01`–`M03`) | 18 klip | `[x]` Kode & visual check selesai |
 | Niche 2 — Holiday Overlays (`M04`–`M06`) | 18 klip | `[ ]` Prioritas 1 (Upload Batch Awal) |
 | Niche 3 — Bokeh, Frost & Refraction (`M07`–`M09`) | 18 klip | `[ ]` Belum dikerjakan |
 | Niche 4 — Festive Geometric & Nordic Grids (`M10`–`M12`) | 18 klip | `[ ]` Belum dikerjakan |
@@ -29,13 +29,13 @@ Progres pengerjaan `remotion-christmas-2026`. Strategi eksekusi disusun agar **N
 - [x] Generate `72` mutasi varian (`m01a`–`m24c`) di `src/config/variant-presets.json`.
 - [x] Susun katalog lengkap `144` klip (`288` listing) di `catalog.md` dan verifikasi `npm run sync:metadata`, `npm run export:csv`, serta `npm run render:dry`.
 - [x] Siapkan `src/compositions/MasterScaffold.tsx` dan daftarkan seluruh `24` komposisi di `src/Root.tsx` (`npm run typecheck` lolos).
+- [x] **Niche 1 — New Year `2027` (`M01`–`M03`, 18 klip)**: `Countdown2027Master.tsx`, `Kinetic2027Master.tsx`, `FireworksGoldMaster.tsx` terverifikasi `typecheck`, `build`, still check visual, & `render:dry --niche=1`.
 
 ---
 
 ## 2. Belum Dikerjakan (`[ ]`)
 
 ### 2.1 Implementasi Komposisi Visual (Prioritas Launch Cepat)
-- [ ] **Niche 1 — New Year `2027` (`M01`–`M03`, 18 klip)**: `Countdown2027`, `Kinetic2027`, `FireworksGold`.
 - [ ] **Niche 2 — Holiday Overlays (`M04`–`M06`, 18 klip Alpha + Green Screen)**: `SnowfallOverlay`, `SparkleDust`, `FestiveWipe`.
 - [ ] **Niche 3 — Bokeh, Frost & Refraction (`M07`–`M09`, 18 klip)**: `GoldenBokeh`, `FrostedGlass`, `RibbonRefraction`.
 - [ ] **Niche 4 — Festive Geometric & Nordic Grids (`M10`–`M12`, 18 klip)**: `SnowflakeGrid`, `GreetingFrame`, `FestiveBento`.
