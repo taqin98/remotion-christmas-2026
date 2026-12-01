@@ -1,0 +1,55 @@
+# Checklist Proyek Christmas 2026 & New Year 2027 (8 Niche · 24 Master · 144 Klip · 288 Listing)
+
+Progres pengerjaan `remotion-christmas-2026`. Strategi eksekusi disusun agar **Niche 1 (`2027`) + Niche 2 (Holiday Overlays)** selesai dan langsung di-upload paling awal guna mengejar momentum puncak Desember 2026.
+
+---
+
+## Ringkasan Progres
+
+| Bagian | Target | Status |
+| :--- | :---: | :--- |
+| Fondasi Konfigurasi, OKLCH Themes & Katalog 144 Klip | 1 setup | `[x]` Selesai |
+| Niche 1 — New Year `2027` (`M01`–`M03`) | 18 klip | `[ ]` Prioritas 1 (Upload Batch Awal) |
+| Niche 2 — Holiday Overlays (`M04`–`M06`) | 18 klip | `[ ]` Prioritas 1 (Upload Batch Awal) |
+| Niche 3 — Bokeh, Frost & Refraction (`M07`–`M09`) | 18 klip | `[ ]` Belum dikerjakan |
+| Niche 4 — Festive Geometric & Nordic Grids (`M10`–`M12`) | 18 klip | `[ ]` Belum dikerjakan |
+| Niche 5 — Sale & Promo Overlays (`M13`–`M15`) | 18 klip | `[ ]` Belum dikerjakan |
+| Niche 6 — Stage LED & `2027` Party VJ Loops (`M16`–`M18`) | 18 klip | `[ ]` Belum dikerjakan |
+| Niche 7 — Cozy Winter, Aurora & Embers (`M19`–`M21`) | 18 klip | `[ ]` Belum dikerjakan |
+| Niche 8 — Luxury Champagne, Silk & Candlelight (`M22`–`M24`) | 18 klip | `[ ]` Belum dikerjakan |
+| Sync ke MacBook Pro M1, Full 4K Render, QA & Upload | 144 klip | `[ ]` Belum dikerjakan |
+
+---
+
+## 1. Sudah Dikerjakan (`[x]`)
+
+- [x] Scaffold proyek dari boilerplate ke `remotion-christmas-2026` + `npm install`.
+- [x] Update `package.json` dan `project.config.json` (`8` niche, `24` master `M01`–`M24`, `expectedClipCount: 144`).
+- [x] Konfigurasi 4 palet OKLCH musiman di `src/config/themes.ts` (`crimsonGold`, `nordicFrost`, `emeraldPine`, `midnight2027`).
+- [x] Generate `72` mutasi varian (`m01a`–`m24c`) di `src/config/variant-presets.json`.
+- [x] Susun katalog lengkap `144` klip (`288` listing) di `catalog.md` dan verifikasi `npm run sync:metadata`, `npm run export:csv`, serta `npm run render:dry`.
+- [x] Siapkan `src/compositions/MasterScaffold.tsx` dan daftarkan seluruh `24` komposisi di `src/Root.tsx` (`npm run typecheck` lolos).
+
+---
+
+## 2. Belum Dikerjakan (`[ ]`)
+
+### 2.1 Implementasi Komposisi Visual (Prioritas Launch Cepat)
+- [ ] **Niche 1 — New Year `2027` (`M01`–`M03`, 18 klip)**: `Countdown2027`, `Kinetic2027`, `FireworksGold`.
+- [ ] **Niche 2 — Holiday Overlays (`M04`–`M06`, 18 klip Alpha + Green Screen)**: `SnowfallOverlay`, `SparkleDust`, `FestiveWipe`.
+- [ ] **Niche 3 — Bokeh, Frost & Refraction (`M07`–`M09`, 18 klip)**: `GoldenBokeh`, `FrostedGlass`, `RibbonRefraction`.
+- [ ] **Niche 4 — Festive Geometric & Nordic Grids (`M10`–`M12`, 18 klip)**: `SnowflakeGrid`, `GreetingFrame`, `FestiveBento`.
+- [ ] **Niche 5 — Sale & Promo Overlays (`M13`–`M15`, 18 klip Alpha + Green Screen)**: `HolidayLowerThird`, `PromoBadge`, `RibbonBanner`.
+- [ ] **Niche 6 — Stage LED & `2027` Party VJ Loops (`M16`–`M18`, 18 klip)**: `GoldTunnel`, `LaserGrid2027`, `BeatRings`.
+- [ ] **Niche 7 — Cozy Winter, Aurora & Embers (`M19`–`M21`, 18 klip)**: `AuroraSnow`, `EmberGlow`, `WinterNightSky`.
+- [ ] **Niche 8 — Luxury Champagne, Silk & Candlelight (`M22`–`M24`, 18 klip)**: `ChampagneCaustics`, `VelvetSilk`, `StarlightOrbs`.
+
+### 2.2 Render Batch 4K per Niche (MacBook Pro M1)
+- [ ] Render Niche 1 & 2 dulu (`node scripts/render-batch.mjs --niche=1 --skip-existing` & `--niche=2`) lalu langsung upload batch pertama.
+- [ ] Render Niche 3–8 secara bertahap (`--niche=3` s/d `--niche=8`).
+
+### 2.3 QA & Upload ke Microstock Agency
+- [ ] Uji loop seamless 4K, transparansi `_alp.mov` (Niche 2 & 5), dan chroma key `#00FF00` (`_gs.mp4`).
+- [ ] Upload `144` klip + `dist/metadata/adobe_stock_upload.csv` ke **Adobe Stock** (`144` listing).
+- [ ] Upload `144` klip + `dist/metadata/shutterstock_upload.csv` ke **Shutterstock** (`144` listing).
+

@@ -1,8 +1,8 @@
 {
-  "name": "remotion-microstock-boilerplate",
+  "name": "remotion-christmas-2026",
   "version": "1.0.0",
   "private": true,
-  "description": "Reusable Remotion 4K microstock motion graphics boilerplate for Adobe Stock and Shutterstock Video",
+  "description": "Remotion 4K microstock motion graphics pipeline for Christmas 2026 & New Year 2027 (8 Niches, 144 Clips, 288 Listings)",
   "scripts": {
     "dev": "remotion studio src/index.ts",
     "build": "remotion bundle src/index.ts",

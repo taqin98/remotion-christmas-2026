@@ -1,26 +1,209 @@
 {
-  "projectName": "remotion-microstock-boilerplate",
+  "projectName": "remotion-christmas-2026",
   "catalogFile": "catalog.md",
-  "expectedClipCount": 4,
+  "expectedClipCount": 144,
   "niches": {
-    "1": "Niche-1-Sample-Loops",
-    "2": "Niche-2-Sample-Overlays"
+    "1": "Niche-1-NewYear-2027",
+    "2": "Niche-2-Holiday-Overlays",
+    "3": "Niche-3-Bokeh-Frost",
+    "4": "Niche-4-Festive-Grids",
+    "5": "Niche-5-Sale-Overlays",
+    "6": "Niche-6-Party-VJ-2027",
+    "7": "Niche-7-Winter-Ambient",
+    "8": "Niche-8-Luxury-Candlelight"
   },
   "masters": {
     "M01": {
-      "compositionId": "M01-SampleLoop",
+      "compositionId": "M01-Countdown2027",
+      "displayName": "Minimalist 2027 Countdown",
+      "niche": 1,
+      "fps": 30,
+      "durationInFrames": 330,
+      "isOverlayNiche": false
+    },
+    "M02": {
+      "compositionId": "M02-Kinetic2027",
+      "displayName": "Kinetic 2027 Typography Loop",
       "niche": 1,
       "fps": 30,
       "durationInFrames": 450,
       "isOverlayNiche": false
     },
-    "M02": {
-      "compositionId": "M02-SampleOverlay",
+    "M03": {
+      "compositionId": "M03-FireworksGold",
+      "displayName": "Golden New Year Fireworks Burst",
+      "niche": 1,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M04": {
+      "compositionId": "M04-SnowfallOverlay",
+      "displayName": "Seamless Falling Snow Overlay",
       "niche": 2,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": true
+    },
+    "M05": {
+      "compositionId": "M05-SparkleDust",
+      "displayName": "Golden Glitter & Sparkle Dust Overlay",
+      "niche": 2,
+      "fps": 30,
+      "durationInFrames": 300,
+      "isOverlayNiche": true
+    },
+    "M06": {
+      "compositionId": "M06-FestiveWipe",
+      "displayName": "Festive Light-Sweep Wipe Transition",
+      "niche": 2,
+      "fps": 60,
+      "durationInFrames": 90,
+      "isOverlayNiche": true
+    },
+    "M07": {
+      "compositionId": "M07-GoldenBokeh",
+      "displayName": "Warm Golden Holiday Bokeh Loop",
+      "niche": 3,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M08": {
+      "compositionId": "M08-FrostedGlass",
+      "displayName": "Winter Frosted Glass Refraction",
+      "niche": 3,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M09": {
+      "compositionId": "M09-RibbonRefraction",
+      "displayName": "Luxury Festive Ribbon Glass Wave",
+      "niche": 3,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M10": {
+      "compositionId": "M10-SnowflakeGrid",
+      "displayName": "Nordic Geometric Snowflake Tessellation",
+      "niche": 4,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M11": {
+      "compositionId": "M11-GreetingFrame",
+      "displayName": "Minimalist Copy-Space Greeting Frame",
+      "niche": 4,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M12": {
+      "compositionId": "M12-FestiveBento",
+      "displayName": "Modular Holiday Bento Promo Grid",
+      "niche": 4,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M13": {
+      "compositionId": "M13-HolidayLowerThird",
+      "displayName": "Holiday Glass Lower Third Bar",
+      "niche": 5,
+      "fps": 30,
+      "durationInFrames": 240,
+      "isOverlayNiche": true
+    },
+    "M14": {
+      "compositionId": "M14-PromoBadge",
+      "displayName": "End-of-Year Sale Copy-Space Badge",
+      "niche": 5,
       "fps": 30,
       "durationInFrames": 180,
       "isOverlayNiche": true
+    },
+    "M15": {
+      "compositionId": "M15-RibbonBanner",
+      "displayName": "Festive Ribbon Sale Banner Overlay",
+      "niche": 5,
+      "fps": 30,
+      "durationInFrames": 240,
+      "isOverlayNiche": true
+    },
+    "M16": {
+      "compositionId": "M16-GoldTunnel",
+      "displayName": "2027 Golden Stage Light Tunnel",
+      "niche": 6,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M17": {
+      "compositionId": "M17-LaserGrid2027",
+      "displayName": "New Year Celebration Laser Grid",
+      "niche": 6,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M18": {
+      "compositionId": "M18-BeatRings",
+      "displayName": "Radial Gold Party Beat Rings",
+      "niche": 6,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M19": {
+      "compositionId": "M19-AuroraSnow",
+      "displayName": "Winter Aurora Borealis & Snow Drift",
+      "niche": 7,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M20": {
+      "compositionId": "M20-EmberGlow",
+      "displayName": "Cozy Warm Fireplace Ember Glow",
+      "niche": 7,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M21": {
+      "compositionId": "M21-WinterNightSky",
+      "displayName": "Starlit Silent Winter Night Sky",
+      "niche": 7,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M22": {
+      "compositionId": "M22-ChampagneCaustics",
+      "displayName": "Golden Champagne Caustic Shimmer",
+      "niche": 8,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M23": {
+      "compositionId": "M23-VelvetSilk",
+      "displayName": "Luxury Crimson & Gold Velvet Silk",
+      "niche": 8,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
+    },
+    "M24": {
+      "compositionId": "M24-StarlightOrbs",
+      "displayName": "Warm Candlelight & Starlight Orbs",
+      "niche": 8,
+      "fps": 30,
+      "durationInFrames": 450,
+      "isOverlayNiche": false
     }
   }
 }
-

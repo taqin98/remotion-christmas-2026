@@ -1,16 +1,509 @@
 {
   "m01a": {
     "masterId": "M01",
-    "theme": "glassAccent",
-    "waveDensity": 3.0,
-    "flowSpeed": 1,
-    "grainStrength": 0.015
+    "theme": "midnight2027",
+    "startNumber": 10,
+    "ringStyle": "thinArc",
+    "showProgressRing": true
+  },
+  "m01b": {
+    "masterId": "M01",
+    "theme": "crimsonGold",
+    "startNumber": 10,
+    "ringStyle": "tickDial",
+    "showProgressRing": true
+  },
+  "m01c": {
+    "masterId": "M01",
+    "theme": "nordicFrost",
+    "startNumber": 5,
+    "ringStyle": "doubleHalo",
+    "showProgressRing": true
   },
   "m02a": {
     "masterId": "M02",
-    "theme": "midnightDark",
-    "accentWidth": 520,
-    "cornerRadius": 28
+    "theme": "midnight2027",
+    "rows": 5,
+    "slantAngle": -6,
+    "shimmerStrength": 0.7
+  },
+  "m02b": {
+    "masterId": "M02",
+    "theme": "emeraldPine",
+    "rows": 4,
+    "slantAngle": 8,
+    "shimmerStrength": 0.55
+  },
+  "m02c": {
+    "masterId": "M02",
+    "theme": "crimsonGold",
+    "rows": 6,
+    "slantAngle": 0,
+    "shimmerStrength": 0.8
+  },
+  "m03a": {
+    "masterId": "M03",
+    "theme": "midnight2027",
+    "burstCount": 6,
+    "trailLength": 0.75,
+    "sparkDensity": 140
+  },
+  "m03b": {
+    "masterId": "M03",
+    "theme": "crimsonGold",
+    "burstCount": 8,
+    "trailLength": 0.6,
+    "sparkDensity": 180
+  },
+  "m03c": {
+    "masterId": "M03",
+    "theme": "nordicFrost",
+    "burstCount": 5,
+    "trailLength": 0.85,
+    "sparkDensity": 120
+  },
+  "m04a": {
+    "masterId": "M04",
+    "theme": "nordicFrost",
+    "flakeCount": 140,
+    "windDrift": 0.25,
+    "bokehBlur": 0.65
+  },
+  "m04b": {
+    "masterId": "M04",
+    "theme": "nordicFrost",
+    "flakeCount": 220,
+    "windDrift": 0.65,
+    "bokehBlur": 0.2
+  },
+  "m04c": {
+    "masterId": "M04",
+    "theme": "midnight2027",
+    "flakeCount": 110,
+    "windDrift": -0.15,
+    "bokehBlur": 0.45
+  },
+  "m05a": {
+    "masterId": "M05",
+    "theme": "midnight2027",
+    "particleCount": 160,
+    "direction": "upward",
+    "twinkleSpeed": 2
+  },
+  "m05b": {
+    "masterId": "M05",
+    "theme": "crimsonGold",
+    "particleCount": 95,
+    "direction": "ambient",
+    "twinkleSpeed": 3.2
+  },
+  "m05c": {
+    "masterId": "M05",
+    "theme": "emeraldPine",
+    "particleCount": 190,
+    "direction": "swirl",
+    "twinkleSpeed": 2.5
+  },
+  "m06a": {
+    "masterId": "M06",
+    "theme": "crimsonGold",
+    "direction": "diagonal",
+    "ribbonCount": 4,
+    "shimmer": true
+  },
+  "m06b": {
+    "masterId": "M06",
+    "theme": "nordicFrost",
+    "direction": "horizontal",
+    "ribbonCount": 5,
+    "shimmer": true
+  },
+  "m06c": {
+    "masterId": "M06",
+    "theme": "midnight2027",
+    "direction": "radial",
+    "ribbonCount": 3,
+    "shimmer": true
+  },
+  "m07a": {
+    "masterId": "M07",
+    "theme": "crimsonGold",
+    "orbCount": 42,
+    "softness": 0.78,
+    "colorMix": "warmCrimson"
+  },
+  "m07b": {
+    "masterId": "M07",
+    "theme": "emeraldPine",
+    "orbCount": 36,
+    "softness": 0.72,
+    "colorMix": "pineGold"
+  },
+  "m07c": {
+    "masterId": "M07",
+    "theme": "midnight2027",
+    "orbCount": 48,
+    "softness": 0.85,
+    "colorMix": "pureGold"
+  },
+  "m08a": {
+    "masterId": "M08",
+    "theme": "nordicFrost",
+    "fluteDensity": 20,
+    "blurRadius": 0.7,
+    "dispersion": 0.004
+  },
+  "m08b": {
+    "masterId": "M08",
+    "theme": "crimsonGold",
+    "fluteDensity": 14,
+    "blurRadius": 0.6,
+    "dispersion": 0.003
+  },
+  "m08c": {
+    "masterId": "M08",
+    "theme": "emeraldPine",
+    "fluteDensity": 26,
+    "blurRadius": 0.55,
+    "dispersion": 0.005
+  },
+  "m09a": {
+    "masterId": "M09",
+    "theme": "crimsonGold",
+    "waveCount": 3,
+    "ribbonTwist": 1.4,
+    "sheen": 0.65
+  },
+  "m09b": {
+    "masterId": "M09",
+    "theme": "midnight2027",
+    "waveCount": 4,
+    "ribbonTwist": 1.8,
+    "sheen": 0.8
+  },
+  "m09c": {
+    "masterId": "M09",
+    "theme": "nordicFrost",
+    "waveCount": 2,
+    "ribbonTwist": 1.1,
+    "sheen": 0.55
+  },
+  "m10a": {
+    "masterId": "M10",
+    "theme": "nordicFrost",
+    "gridDensity": 6,
+    "strokeWeight": 2,
+    "rotationStep": 30
+  },
+  "m10b": {
+    "masterId": "M10",
+    "theme": "crimsonGold",
+    "gridDensity": 5,
+    "strokeWeight": 2.4,
+    "rotationStep": 45
+  },
+  "m10c": {
+    "masterId": "M10",
+    "theme": "emeraldPine",
+    "gridDensity": 7,
+    "strokeWeight": 1.6,
+    "rotationStep": 60
+  },
+  "m11a": {
+    "masterId": "M11",
+    "theme": "crimsonGold",
+    "borderStyle": "doubleGold",
+    "ornamentDensity": "low",
+    "marginRatio": 0.14
+  },
+  "m11b": {
+    "masterId": "M11",
+    "theme": "emeraldPine",
+    "borderStyle": "cornerLeaf",
+    "ornamentDensity": "medium",
+    "marginRatio": 0.12
+  },
+  "m11c": {
+    "masterId": "M11",
+    "theme": "midnight2027",
+    "borderStyle": "artDeco",
+    "ornamentDensity": "low",
+    "marginRatio": 0.15
+  },
+  "m12a": {
+    "masterId": "M12",
+    "theme": "crimsonGold",
+    "columns": 6,
+    "rows": 4,
+    "cornerRadius": 20,
+    "centerClear": true
+  },
+  "m12b": {
+    "masterId": "M12",
+    "theme": "nordicFrost",
+    "columns": 5,
+    "rows": 4,
+    "cornerRadius": 16,
+    "centerClear": true
+  },
+  "m12c": {
+    "masterId": "M12",
+    "theme": "midnight2027",
+    "columns": 6,
+    "rows": 3,
+    "cornerRadius": 24,
+    "centerClear": true
+  },
+  "m13a": {
+    "masterId": "M13",
+    "theme": "crimsonGold",
+    "layout": "pillBar",
+    "accentDot": true,
+    "barWidth": 960
+  },
+  "m13b": {
+    "masterId": "M13",
+    "theme": "emeraldPine",
+    "layout": "splitCard",
+    "accentDot": true,
+    "barWidth": 1040
+  },
+  "m13c": {
+    "masterId": "M13",
+    "theme": "midnight2027",
+    "layout": "sleekLine",
+    "accentDot": false,
+    "barWidth": 900
+  },
+  "m14a": {
+    "masterId": "M14",
+    "theme": "crimsonGold",
+    "badgeShape": "ribbonSeal",
+    "size": 420,
+    "pulseGlow": true
+  },
+  "m14b": {
+    "masterId": "M14",
+    "theme": "midnight2027",
+    "badgeShape": "starBurst",
+    "size": 440,
+    "pulseGlow": true
+  },
+  "m14c": {
+    "masterId": "M14",
+    "theme": "nordicFrost",
+    "badgeShape": "giftTag",
+    "size": 390,
+    "pulseGlow": false
+  },
+  "m15a": {
+    "masterId": "M15",
+    "theme": "crimsonGold",
+    "bannerWidth": 1680,
+    "trimThickness": 4,
+    "foldEnds": true
+  },
+  "m15b": {
+    "masterId": "M15",
+    "theme": "emeraldPine",
+    "bannerWidth": 1520,
+    "trimThickness": 3,
+    "foldEnds": false
+  },
+  "m15c": {
+    "masterId": "M15",
+    "theme": "midnight2027",
+    "bannerWidth": 1740,
+    "trimThickness": 5,
+    "foldEnds": true
+  },
+  "m16a": {
+    "masterId": "M16",
+    "theme": "midnight2027",
+    "ringShape": "arch",
+    "tunnelSpeed": 1,
+    "ringCount": 18
+  },
+  "m16b": {
+    "masterId": "M16",
+    "theme": "crimsonGold",
+    "ringShape": "octagon",
+    "tunnelSpeed": 2,
+    "ringCount": 22
+  },
+  "m16c": {
+    "masterId": "M16",
+    "theme": "nordicFrost",
+    "ringShape": "hexagon",
+    "tunnelSpeed": 1,
+    "ringCount": 20
+  },
+  "m17a": {
+    "masterId": "M17",
+    "theme": "midnight2027",
+    "beamCount": 16,
+    "gridSpeed": 1,
+    "horizonGlow": 0.85
+  },
+  "m17b": {
+    "masterId": "M17",
+    "theme": "crimsonGold",
+    "beamCount": 20,
+    "gridSpeed": 2,
+    "horizonGlow": 0.7
+  },
+  "m17c": {
+    "masterId": "M17",
+    "theme": "nordicFrost",
+    "beamCount": 14,
+    "gridSpeed": 1,
+    "horizonGlow": 0.75
+  },
+  "m18a": {
+    "masterId": "M18",
+    "theme": "midnight2027",
+    "ringCount": 12,
+    "pulseFrequency": 2,
+    "shimmerArcs": true
+  },
+  "m18b": {
+    "masterId": "M18",
+    "theme": "crimsonGold",
+    "ringCount": 16,
+    "pulseFrequency": 3,
+    "shimmerArcs": true
+  },
+  "m18c": {
+    "masterId": "M18",
+    "theme": "emeraldPine",
+    "ringCount": 10,
+    "pulseFrequency": 2,
+    "shimmerArcs": false
+  },
+  "m19a": {
+    "masterId": "M19",
+    "theme": "nordicFrost",
+    "curtainCount": 3,
+    "snowDensity": 65,
+    "waveSpeed": 1
+  },
+  "m19b": {
+    "masterId": "M19",
+    "theme": "emeraldPine",
+    "curtainCount": 4,
+    "snowDensity": 50,
+    "waveSpeed": 1
+  },
+  "m19c": {
+    "masterId": "M19",
+    "theme": "midnight2027",
+    "curtainCount": 3,
+    "snowDensity": 40,
+    "waveSpeed": 1
+  },
+  "m20a": {
+    "masterId": "M20",
+    "theme": "crimsonGold",
+    "emberCount": 85,
+    "warmthBias": 0.85,
+    "driftSpeed": 1
+  },
+  "m20b": {
+    "masterId": "M20",
+    "theme": "midnight2027",
+    "emberCount": 110,
+    "warmthBias": 0.7,
+    "driftSpeed": 1
+  },
+  "m20c": {
+    "masterId": "M20",
+    "theme": "crimsonGold",
+    "emberCount": 60,
+    "warmthBias": 0.95,
+    "driftSpeed": 1
+  },
+  "m21a": {
+    "masterId": "M21",
+    "theme": "nordicFrost",
+    "starCount": 180,
+    "twinkleRate": 1.4,
+    "nebulaSoftness": 0.6
+  },
+  "m21b": {
+    "masterId": "M21",
+    "theme": "midnight2027",
+    "starCount": 150,
+    "twinkleRate": 1.8,
+    "nebulaSoftness": 0.5
+  },
+  "m21c": {
+    "masterId": "M21",
+    "theme": "emeraldPine",
+    "starCount": 140,
+    "twinkleRate": 1.2,
+    "nebulaSoftness": 0.7
+  },
+  "m22a": {
+    "masterId": "M22",
+    "theme": "midnight2027",
+    "causticScale": 3.4,
+    "softness": 0.65,
+    "shimmerLevel": 0.8
+  },
+  "m22b": {
+    "masterId": "M22",
+    "theme": "crimsonGold",
+    "causticScale": 2.8,
+    "softness": 0.7,
+    "shimmerLevel": 0.72
+  },
+  "m22c": {
+    "masterId": "M22",
+    "theme": "nordicFrost",
+    "causticScale": 4,
+    "softness": 0.6,
+    "shimmerLevel": 0.68
+  },
+  "m23a": {
+    "masterId": "M23",
+    "theme": "crimsonGold",
+    "foldCount": 2.5,
+    "sheenIntensity": 0.6,
+    "drapeAngle": 18
+  },
+  "m23b": {
+    "masterId": "M23",
+    "theme": "emeraldPine",
+    "foldCount": 3,
+    "sheenIntensity": 0.55,
+    "drapeAngle": -14
+  },
+  "m23c": {
+    "masterId": "M23",
+    "theme": "midnight2027",
+    "foldCount": 2.2,
+    "sheenIntensity": 0.75,
+    "drapeAngle": 8
+  },
+  "m24a": {
+    "masterId": "M24",
+    "theme": "crimsonGold",
+    "orbCount": 16,
+    "haloSoftness": 0.82,
+    "warmRays": true
+  },
+  "m24b": {
+    "masterId": "M24",
+    "theme": "midnight2027",
+    "orbCount": 12,
+    "haloSoftness": 0.9,
+    "warmRays": true
+  },
+  "m24c": {
+    "masterId": "M24",
+    "theme": "emeraldPine",
+    "orbCount": 18,
+    "haloSoftness": 0.78,
+    "warmRays": false
   }
 }
-

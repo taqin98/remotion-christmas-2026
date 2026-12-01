@@ -1,13 +1,7 @@
 import React from 'react';
 import { Composition, Folder } from 'remotion';
-import {
-  SampleLoopMaster,
-  sampleLoopSchema,
-} from './compositions/sampleLoop';
-import {
-  SampleOverlayMaster,
-  sampleOverlaySchema,
-} from './compositions/sampleOverlay';
+import { masterCompositionSchema } from './config/masterRegistry';
+import { MasterScaffold } from './compositions/MasterScaffold';
 
 const calculateMasterMetadata = ({
   props,
@@ -28,56 +22,491 @@ const calculateMasterMetadata = ({
 export const RemotionRoot: React.FC = () => {
   return (
     <>
-      <Folder name="Niche-1-Sample-Loops">
+      <Folder name="Niche-1-NewYear-2027">
         <Composition
-          id="M01-SampleLoop"
-          component={SampleLoopMaster}
-          schema={sampleLoopSchema}
+          id="M01-Countdown2027"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={330}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M01',
+            variantKey: 'm01a',
+            theme: 'midnight2027' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 330,
+          }}
+        />
+        <Composition
+          id="M02-Kinetic2027"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
           width={3840}
           height={2160}
           fps={30}
           durationInFrames={450}
           calculateMetadata={calculateMasterMetadata}
           defaultProps={{
-            masterId: 'M01',
-            variantKey: 'm01a',
-            theme: 'glassAccent' as const,
+            masterId: 'M02',
+            variantKey: 'm02a',
+            theme: 'midnight2027' as const,
             width: 3840,
             height: 2160,
             fps: 30,
             durationInFrames: 450,
-            waveDensity: 3.0,
-            flowSpeed: 1,
-            grainStrength: 0.015,
+          }}
+        />
+        <Composition
+          id="M03-FireworksGold"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M03',
+            variantKey: 'm03a',
+            theme: 'midnight2027' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
           }}
         />
       </Folder>
 
-      <Folder name="Niche-2-Sample-Overlays">
+      <Folder name="Niche-2-Holiday-Overlays">
         <Composition
-          id="M02-SampleOverlay"
-          component={SampleOverlayMaster}
-          schema={sampleOverlaySchema}
+          id="M04-SnowfallOverlay"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M04',
+            variantKey: 'm04a',
+            theme: 'nordicFrost' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+            bgMode: 'alpha' as const,
+          }}
+        />
+        <Composition
+          id="M05-SparkleDust"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={300}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M05',
+            variantKey: 'm05a',
+            theme: 'midnight2027' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 300,
+            bgMode: 'alpha' as const,
+          }}
+        />
+        <Composition
+          id="M06-FestiveWipe"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={60}
+          durationInFrames={90}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M06',
+            variantKey: 'm06a',
+            theme: 'crimsonGold' as const,
+            width: 3840,
+            height: 2160,
+            fps: 60,
+            durationInFrames: 90,
+            bgMode: 'alpha' as const,
+          }}
+        />
+      </Folder>
+
+      <Folder name="Niche-3-Bokeh-Frost">
+        <Composition
+          id="M07-GoldenBokeh"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M07',
+            variantKey: 'm07a',
+            theme: 'crimsonGold' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+          }}
+        />
+        <Composition
+          id="M08-FrostedGlass"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M08',
+            variantKey: 'm08a',
+            theme: 'nordicFrost' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+          }}
+        />
+        <Composition
+          id="M09-RibbonRefraction"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M09',
+            variantKey: 'm09a',
+            theme: 'crimsonGold' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+          }}
+        />
+      </Folder>
+
+      <Folder name="Niche-4-Festive-Grids">
+        <Composition
+          id="M10-SnowflakeGrid"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M10',
+            variantKey: 'm10a',
+            theme: 'nordicFrost' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+          }}
+        />
+        <Composition
+          id="M11-GreetingFrame"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M11',
+            variantKey: 'm11a',
+            theme: 'crimsonGold' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+          }}
+        />
+        <Composition
+          id="M12-FestiveBento"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M12',
+            variantKey: 'm12a',
+            theme: 'crimsonGold' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+          }}
+        />
+      </Folder>
+
+      <Folder name="Niche-5-Sale-Overlays">
+        <Composition
+          id="M13-HolidayLowerThird"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={240}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M13',
+            variantKey: 'm13a',
+            theme: 'crimsonGold' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 240,
+            bgMode: 'alpha' as const,
+          }}
+        />
+        <Composition
+          id="M14-PromoBadge"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
           width={3840}
           height={2160}
           fps={30}
           durationInFrames={180}
           calculateMetadata={calculateMasterMetadata}
           defaultProps={{
-            masterId: 'M02',
-            variantKey: 'm02a',
-            theme: 'midnightDark' as const,
+            masterId: 'M14',
+            variantKey: 'm14a',
+            theme: 'crimsonGold' as const,
             width: 3840,
             height: 2160,
             fps: 30,
             durationInFrames: 180,
             bgMode: 'alpha' as const,
-            accentWidth: 520,
-            cornerRadius: 28,
+          }}
+        />
+        <Composition
+          id="M15-RibbonBanner"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={240}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M15',
+            variantKey: 'm15a',
+            theme: 'crimsonGold' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 240,
+            bgMode: 'alpha' as const,
+          }}
+        />
+      </Folder>
+
+      <Folder name="Niche-6-Party-VJ-2027">
+        <Composition
+          id="M16-GoldTunnel"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M16',
+            variantKey: 'm16a',
+            theme: 'midnight2027' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+          }}
+        />
+        <Composition
+          id="M17-LaserGrid2027"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M17',
+            variantKey: 'm17a',
+            theme: 'midnight2027' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+          }}
+        />
+        <Composition
+          id="M18-BeatRings"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M18',
+            variantKey: 'm18a',
+            theme: 'midnight2027' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+          }}
+        />
+      </Folder>
+
+      <Folder name="Niche-7-Winter-Ambient">
+        <Composition
+          id="M19-AuroraSnow"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M19',
+            variantKey: 'm19a',
+            theme: 'nordicFrost' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+          }}
+        />
+        <Composition
+          id="M20-EmberGlow"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M20',
+            variantKey: 'm20a',
+            theme: 'crimsonGold' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+          }}
+        />
+        <Composition
+          id="M21-WinterNightSky"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M21',
+            variantKey: 'm21a',
+            theme: 'nordicFrost' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+          }}
+        />
+      </Folder>
+
+      <Folder name="Niche-8-Luxury-Candlelight">
+        <Composition
+          id="M22-ChampagneCaustics"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M22',
+            variantKey: 'm22a',
+            theme: 'midnight2027' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+          }}
+        />
+        <Composition
+          id="M23-VelvetSilk"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M23',
+            variantKey: 'm23a',
+            theme: 'crimsonGold' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+          }}
+        />
+        <Composition
+          id="M24-StarlightOrbs"
+          component={MasterScaffold}
+          schema={masterCompositionSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M24',
+            variantKey: 'm24a',
+            theme: 'crimsonGold' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
           }}
         />
       </Folder>
     </>
   );
 };
-
