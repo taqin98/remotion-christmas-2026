@@ -34,6 +34,14 @@ import {
   SnowflakeGridMaster,
   snowflakeGridSchema,
 } from './compositions/niche4';
+import {
+  HolidayLowerThirdMaster,
+  holidayLowerThirdSchema,
+  PromoBadgeMaster,
+  promoBadgeSchema,
+  RibbonBannerMaster,
+  ribbonBannerSchema,
+} from './compositions/niche5';
 
 const calculateMasterMetadata = ({
   props,
@@ -337,8 +345,8 @@ export const RemotionRoot: React.FC = () => {
       <Folder name="Niche-5-Sale-Overlays">
         <Composition
           id="M13-HolidayLowerThird"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={HolidayLowerThirdMaster}
+          schema={holidayLowerThirdSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -353,12 +361,15 @@ export const RemotionRoot: React.FC = () => {
             fps: 30,
             durationInFrames: 240,
             bgMode: 'alpha' as const,
+            layout: 'pillBar' as const,
+            accentDot: true,
+            barWidth: 960,
           }}
         />
         <Composition
           id="M14-PromoBadge"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={PromoBadgeMaster}
+          schema={promoBadgeSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -373,12 +384,15 @@ export const RemotionRoot: React.FC = () => {
             fps: 30,
             durationInFrames: 180,
             bgMode: 'alpha' as const,
+            badgeShape: 'ribbonSeal' as const,
+            size: 420,
+            pulseGlow: true,
           }}
         />
         <Composition
           id="M15-RibbonBanner"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={RibbonBannerMaster}
+          schema={ribbonBannerSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -393,6 +407,9 @@ export const RemotionRoot: React.FC = () => {
             fps: 30,
             durationInFrames: 240,
             bgMode: 'alpha' as const,
+            bannerWidth: 1680,
+            trimThickness: 4,
+            foldEnds: true,
           }}
         />
       </Folder>
