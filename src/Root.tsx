@@ -10,6 +10,14 @@ import {
   Kinetic2027Master,
   kinetic2027Schema,
 } from './compositions/niche1';
+import {
+  FestiveWipeMaster,
+  festiveWipeSchema,
+  SnowfallOverlayMaster,
+  snowfallOverlaySchema,
+  SparkleDustMaster,
+  sparkleDustSchema,
+} from './compositions/niche2';
 
 const calculateMasterMetadata = ({
   props,
@@ -102,8 +110,8 @@ export const RemotionRoot: React.FC = () => {
       <Folder name="Niche-2-Holiday-Overlays">
         <Composition
           id="M04-SnowfallOverlay"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={SnowfallOverlayMaster}
+          schema={snowfallOverlaySchema}
           width={3840}
           height={2160}
           fps={30}
@@ -118,12 +126,15 @@ export const RemotionRoot: React.FC = () => {
             fps: 30,
             durationInFrames: 450,
             bgMode: 'alpha' as const,
+            flakeCount: 140,
+            windDrift: 0.25,
+            bokehBlur: 0.65,
           }}
         />
         <Composition
           id="M05-SparkleDust"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={SparkleDustMaster}
+          schema={sparkleDustSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -138,12 +149,15 @@ export const RemotionRoot: React.FC = () => {
             fps: 30,
             durationInFrames: 300,
             bgMode: 'alpha' as const,
+            particleCount: 160,
+            direction: 'upward' as const,
+            twinkleSpeed: 2,
           }}
         />
         <Composition
           id="M06-FestiveWipe"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={FestiveWipeMaster}
+          schema={festiveWipeSchema}
           width={3840}
           height={2160}
           fps={60}
@@ -158,6 +172,9 @@ export const RemotionRoot: React.FC = () => {
             fps: 60,
             durationInFrames: 90,
             bgMode: 'alpha' as const,
+            direction: 'diagonal' as const,
+            ribbonCount: 4,
+            shimmer: true,
           }}
         />
       </Folder>
