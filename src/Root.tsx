@@ -26,6 +26,14 @@ import {
   RibbonRefractionMaster,
   ribbonRefractionSchema,
 } from './compositions/niche3';
+import {
+  FestiveBentoMaster,
+  festiveBentoSchema,
+  GreetingFrameMaster,
+  greetingFrameSchema,
+  SnowflakeGridMaster,
+  snowflakeGridSchema,
+} from './compositions/niche4';
 
 const calculateMasterMetadata = ({
   props,
@@ -259,8 +267,8 @@ export const RemotionRoot: React.FC = () => {
       <Folder name="Niche-4-Festive-Grids">
         <Composition
           id="M10-SnowflakeGrid"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={SnowflakeGridMaster}
+          schema={snowflakeGridSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -274,12 +282,15 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            gridDensity: 6,
+            strokeWeight: 2,
+            rotationStep: 30,
           }}
         />
         <Composition
           id="M11-GreetingFrame"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={GreetingFrameMaster}
+          schema={greetingFrameSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -293,12 +304,15 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            borderStyle: 'doubleGold' as const,
+            ornamentDensity: 'low' as const,
+            marginRatio: 0.14,
           }}
         />
         <Composition
           id="M12-FestiveBento"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={FestiveBentoMaster}
+          schema={festiveBentoSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -312,6 +326,10 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            columns: 6,
+            rows: 4,
+            cornerRadius: 20,
+            centerClear: true,
           }}
         />
       </Folder>

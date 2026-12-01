@@ -12,7 +12,7 @@ Progres pengerjaan `remotion-christmas-2026`. Strategi eksekusi disusun agar **N
 | Niche 1 — New Year `2027` (`M01`–`M03`) | 18 klip | `[x]` Kode & visual check selesai |
 | Niche 2 — Holiday Overlays (`M04`–`M06`) | 18 klip | `[x]` Kode & visual check selesai |
 | Niche 3 — Bokeh, Frost & Refraction (`M07`–`M09`) | 18 klip | `[x]` Kode & visual check selesai |
-| Niche 4 — Festive Geometric & Nordic Grids (`M10`–`M12`) | 18 klip | `[ ]` Belum dikerjakan |
+| Niche 4 — Festive Geometric & Nordic Grids (`M10`–`M12`) | 18 klip | `[x]` Kode & visual check selesai |
 | Niche 5 — Sale & Promo Overlays (`M13`–`M15`) | 18 klip | `[ ]` Belum dikerjakan |
 | Niche 6 — Stage LED & `2027` Party VJ Loops (`M16`–`M18`) | 18 klip | `[ ]` Belum dikerjakan |
 | Niche 7 — Cozy Winter, Aurora & Embers (`M19`–`M21`) | 18 klip | `[ ]` Belum dikerjakan |
@@ -32,13 +32,13 @@ Progres pengerjaan `remotion-christmas-2026`. Strategi eksekusi disusun agar **N
 - [x] **Niche 1 — New Year `2027` (`M01`–`M03`, 18 klip)**: `Countdown2027Master.tsx`, `Kinetic2027Master.tsx`, `FireworksGoldMaster.tsx` terverifikasi `typecheck`, `build`, still check visual, & `render:dry --niche=1`.
 - [x] **Niche 2 — Holiday Overlays (`M04`–`M06`, 18 klip Alpha + Green Screen)**: `SnowfallOverlayMaster.tsx`, `SparkleDustMaster.tsx`, `FestiveWipeMaster.tsx` terverifikasi `typecheck`, still check visual (termasuk full-screen coverage frame 45 `M06`), & `render:dry --niche=2`.
 - [x] **Niche 3 — Bokeh, Frost & Refraction (`M07`–`M09`, 18 klip)**: `GoldenBokehMaster.tsx`, `FrostedGlassMaster.tsx`, `RibbonRefractionMaster.tsx` terverifikasi `typecheck`, still check visual, & `render:dry --niche=3`.
+- [x] **Niche 4 — Festive Geometric & Nordic Grids (`M10`–`M12`, 18 klip)**: `SnowflakeGridMaster.tsx`, `GreetingFrameMaster.tsx`, `FestiveBentoMaster.tsx` terverifikasi `typecheck`, still check visual, & `render:dry --niche=4`.
 
 ---
 
 ## 2. Belum Dikerjakan (`[ ]`)
 
 ### 2.1 Implementasi Komposisi Visual (Prioritas Launch Cepat)
-- [ ] **Niche 4 — Festive Geometric & Nordic Grids (`M10`–`M12`, 18 klip)**: `SnowflakeGrid`, `GreetingFrame`, `FestiveBento`.
 - [ ] **Niche 5 — Sale & Promo Overlays (`M13`–`M15`, 18 klip Alpha + Green Screen)**: `HolidayLowerThird`, `PromoBadge`, `RibbonBanner`.
 - [ ] **Niche 6 — Stage LED & `2027` Party VJ Loops (`M16`–`M18`, 18 klip)**: `GoldTunnel`, `LaserGrid2027`, `BeatRings`.
 - [ ] **Niche 7 — Cozy Winter, Aurora & Embers (`M19`–`M21`, 18 klip)**: `AuroraSnow`, `EmberGlow`, `WinterNightSky`.
