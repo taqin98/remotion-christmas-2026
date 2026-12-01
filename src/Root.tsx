@@ -42,6 +42,14 @@ import {
   RibbonBannerMaster,
   ribbonBannerSchema,
 } from './compositions/niche5';
+import {
+  BeatRingsMaster,
+  beatRingsSchema,
+  GoldTunnelMaster,
+  goldTunnelSchema,
+  LaserGrid2027Master,
+  laserGrid2027Schema,
+} from './compositions/niche6';
 
 const calculateMasterMetadata = ({
   props,
@@ -417,8 +425,8 @@ export const RemotionRoot: React.FC = () => {
       <Folder name="Niche-6-Party-VJ-2027">
         <Composition
           id="M16-GoldTunnel"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={GoldTunnelMaster}
+          schema={goldTunnelSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -432,12 +440,15 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            ringShape: 'arch' as const,
+            tunnelSpeed: 1,
+            ringCount: 18,
           }}
         />
         <Composition
           id="M17-LaserGrid2027"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={LaserGrid2027Master}
+          schema={laserGrid2027Schema}
           width={3840}
           height={2160}
           fps={30}
@@ -451,12 +462,15 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            beamCount: 16,
+            gridSpeed: 1,
+            horizonGlow: 0.85,
           }}
         />
         <Composition
           id="M18-BeatRings"
-          component={MasterScaffold}
-          schema={masterCompositionSchema}
+          component={BeatRingsMaster}
+          schema={beatRingsSchema}
           width={3840}
           height={2160}
           fps={30}
@@ -470,6 +484,9 @@ export const RemotionRoot: React.FC = () => {
             height: 2160,
             fps: 30,
             durationInFrames: 450,
+            ringCount: 12,
+            pulseFrequency: 2,
+            shimmerArcs: true,
           }}
         />
       </Folder>

@@ -14,7 +14,7 @@ Progres pengerjaan `remotion-christmas-2026`. Strategi eksekusi disusun agar **N
 | Niche 3 — Bokeh, Frost & Refraction (`M07`–`M09`) | 18 klip | `[x]` Kode & visual check selesai |
 | Niche 4 — Festive Geometric & Nordic Grids (`M10`–`M12`) | 18 klip | `[x]` Kode & visual check selesai |
 | Niche 5 — Sale & Promo Overlays (`M13`–`M15`) | 18 klip | `[x]` Kode & visual check selesai |
-| Niche 6 — Stage LED & `2027` Party VJ Loops (`M16`–`M18`) | 18 klip | `[ ]` Belum dikerjakan |
+| Niche 6 — Stage LED & `2027` Party VJ Loops (`M16`–`M18`) | 18 klip | `[x]` Kode & visual check selesai |
 | Niche 7 — Cozy Winter, Aurora & Embers (`M19`–`M21`) | 18 klip | `[ ]` Belum dikerjakan |
 | Niche 8 — Luxury Champagne, Silk & Candlelight (`M22`–`M24`) | 18 klip | `[ ]` Belum dikerjakan |
 | Sync ke MacBook Pro M1, Full 4K Render, QA & Upload | 144 klip | `[ ]` Belum dikerjakan |
@@ -34,13 +34,13 @@ Progres pengerjaan `remotion-christmas-2026`. Strategi eksekusi disusun agar **N
 - [x] **Niche 3 — Bokeh, Frost & Refraction (`M07`–`M09`, 18 klip)**: `GoldenBokehMaster.tsx`, `FrostedGlassMaster.tsx`, `RibbonRefractionMaster.tsx` terverifikasi `typecheck`, still check visual, & `render:dry --niche=3`.
 - [x] **Niche 4 — Festive Geometric & Nordic Grids (`M10`–`M12`, 18 klip)**: `SnowflakeGridMaster.tsx`, `GreetingFrameMaster.tsx`, `FestiveBentoMaster.tsx` terverifikasi `typecheck`, still check visual, & `render:dry --niche=4`.
 - [x] **Niche 5 — Sale & Promo Overlays (`M13`–`M15`, 18 klip Alpha + Green Screen)**: `HolidayLowerThirdMaster.tsx`, `PromoBadgeMaster.tsx`, `RibbonBannerMaster.tsx` terverifikasi `typecheck`, still check visual, & `render:dry --niche=5`.
+- [x] **Niche 6 — Stage LED & `2027` Party VJ Loops (`M16`–`M18`, 18 klip)**: `GoldTunnelMaster.tsx`, `LaserGrid2027Master.tsx`, `BeatRingsMaster.tsx` terverifikasi `typecheck`, still check visual, & `render:dry --niche=6`.
 
 ---
 
 ## 2. Belum Dikerjakan (`[ ]`)
 
 ### 2.1 Implementasi Komposisi Visual (Prioritas Launch Cepat)
-- [ ] **Niche 6 — Stage LED & `2027` Party VJ Loops (`M16`–`M18`, 18 klip)**: `GoldTunnel`, `LaserGrid2027`, `BeatRings`.
 - [ ] **Niche 7 — Cozy Winter, Aurora & Embers (`M19`–`M21`, 18 klip)**: `AuroraSnow`, `EmberGlow`, `WinterNightSky`.
 - [ ] **Niche 8 — Luxury Champagne, Silk & Candlelight (`M22`–`M24`, 18 klip)**: `ChampagneCaustics`, `VelvetSilk`, `StarlightOrbs`.
 
