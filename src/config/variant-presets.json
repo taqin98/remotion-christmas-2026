@@ -505,5 +505,125 @@
     "orbCount": 18,
     "haloSoftness": 0.78,
     "warmRays": false
+  },
+  "m25a": {
+    "masterId": "M25",
+    "theme": "midnight2027",
+    "starCount": 9,
+    "starStyle": "facetedGold",
+    "bokehDensity": 16,
+    "swingAmount": 0.85
+  },
+  "m25b": {
+    "masterId": "M25",
+    "theme": "crimsonGold",
+    "starCount": 7,
+    "starStyle": "eightPoint",
+    "bokehDensity": 18,
+    "swingAmount": 0.95
+  },
+  "m25c": {
+    "masterId": "M25",
+    "theme": "nordicFrost",
+    "starCount": 10,
+    "starStyle": "crystalMix",
+    "bokehDensity": 14,
+    "swingAmount": 0.75
+  },
+  "m26a": {
+    "masterId": "M26",
+    "theme": "crimsonGold",
+    "strandCount": 8,
+    "flakeStyle": "mixed",
+    "snowDensity": 180,
+    "swingAmount": 0.8
+  },
+  "m26b": {
+    "masterId": "M26",
+    "theme": "emeraldPine",
+    "strandCount": 7,
+    "flakeStyle": "bold",
+    "snowDensity": 150,
+    "swingAmount": 0.6
+  },
+  "m26c": {
+    "masterId": "M26",
+    "theme": "nordicFrost",
+    "strandCount": 9,
+    "flakeStyle": "lace",
+    "snowDensity": 220,
+    "swingAmount": 1
+  },
+  "m27a": {
+    "masterId": "M27",
+    "theme": "crimsonGold",
+    "baubleCount": 7,
+    "baubleStyle": "mixed",
+    "sparkleDensity": 14,
+    "swingAmount": 0.85
+  },
+  "m27b": {
+    "masterId": "M27",
+    "theme": "midnight2027",
+    "baubleCount": 8,
+    "baubleStyle": "stripedStar",
+    "sparkleDensity": 18,
+    "swingAmount": 1
+  },
+  "m27c": {
+    "masterId": "M27",
+    "theme": "nordicFrost",
+    "baubleCount": 6,
+    "baubleStyle": "classicGloss",
+    "sparkleDensity": 12,
+    "swingAmount": 0.7
+  },
+  "m28a": {
+    "masterId": "M28",
+    "theme": "crimsonGold",
+    "strandCount": 18,
+    "finialStyle": "starDrops",
+    "glowIntensity": 1.05,
+    "twinkleSpeed": 2
+  },
+  "m28b": {
+    "masterId": "M28",
+    "theme": "midnight2027",
+    "strandCount": 20,
+    "finialStyle": "mixedOrbs",
+    "glowIntensity": 1.15,
+    "twinkleSpeed": 2
+  },
+  "m28c": {
+    "masterId": "M28",
+    "theme": "nordicFrost",
+    "strandCount": 16,
+    "finialStyle": "pearlCascade",
+    "glowIntensity": 0.95,
+    "twinkleSpeed": 3
+  },
+  "m29a": {
+    "masterId": "M29",
+    "theme": "midnight2027",
+    "treeAlign": "right",
+    "ribbonStyle": "goldRibbon",
+    "particleCount": 240,
+    "glowIntensity": 1.1
+  },
+  "m29b": {
+    "masterId": "M29",
+    "theme": "crimsonGold",
+    "treeAlign": "center",
+    "ribbonStyle": "crimsonSpark",
+    "particleCount": 260,
+    "glowIntensity": 1.15
+  },
+  "m29c": {
+    "masterId": "M29",
+    "theme": "nordicFrost",
+    "treeAlign": "left",
+    "ribbonStyle": "frostCrystal",
+    "particleCount": 220,
+    "glowIntensity": 1
   }
 }

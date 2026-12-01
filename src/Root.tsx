@@ -65,6 +65,19 @@ import {
   velvetSilkSchema,
 } from './compositions/niche8';
 
+import {
+  FairyLightCurtainMaster,
+  fairyLightCurtainSchema,
+  GoldenSpiralTreeMaster,
+  goldenSpiralTreeSchema,
+  HangingBaublesMaster,
+  hangingBaublesSchema,
+  HangingSnowflakesMaster,
+  hangingSnowflakesSchema,
+  HangingStarsMaster,
+  hangingStarsSchema,
+} from './compositions/niche9';
+
 const calculateMasterMetadata = ({
   props,
 }: {
@@ -639,6 +652,124 @@ export const RemotionRoot: React.FC = () => {
             orbCount: 16,
             haloSoftness: 0.82,
             warmRays: true,
+          }}
+        />
+      </Folder>
+      <Folder name="Niche-9-Holiday-Decor-Motion">
+        <Composition
+          id="M25-HangingStars"
+          component={HangingStarsMaster}
+          schema={hangingStarsSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M25',
+            variantKey: 'm25a',
+            theme: 'midnight2027' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+            starCount: 9,
+            starStyle: 'facetedGold' as const,
+            bokehDensity: 16,
+            swingAmount: 0.85,
+          }}
+        />
+        <Composition
+          id="M26-HangingSnowflakes"
+          component={HangingSnowflakesMaster}
+          schema={hangingSnowflakesSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M26',
+            variantKey: 'm26a',
+            theme: 'crimsonGold' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+            strandCount: 8,
+            flakeStyle: 'mixed' as const,
+            snowDensity: 180,
+            swingAmount: 0.8,
+            vignette: 0.7,
+          }}
+        />
+        <Composition
+          id="M27-HangingBaubles"
+          component={HangingBaublesMaster}
+          schema={hangingBaublesSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M27',
+            variantKey: 'm27a',
+            theme: 'crimsonGold' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+            baubleCount: 7,
+            baubleStyle: 'mixed' as const,
+            sparkleDensity: 14,
+            swingAmount: 0.85,
+          }}
+        />
+        <Composition
+          id="M28-FairyLightCurtain"
+          component={FairyLightCurtainMaster}
+          schema={fairyLightCurtainSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M28',
+            variantKey: 'm28a',
+            theme: 'crimsonGold' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+            strandCount: 18,
+            finialStyle: 'starDrops' as const,
+            glowIntensity: 1.05,
+            twinkleSpeed: 2,
+          }}
+        />
+        <Composition
+          id="M29-GoldenSpiralTree"
+          component={GoldenSpiralTreeMaster}
+          schema={goldenSpiralTreeSchema}
+          width={3840}
+          height={2160}
+          fps={30}
+          durationInFrames={450}
+          calculateMetadata={calculateMasterMetadata}
+          defaultProps={{
+            masterId: 'M29',
+            variantKey: 'm29a',
+            theme: 'midnight2027' as const,
+            width: 3840,
+            height: 2160,
+            fps: 30,
+            durationInFrames: 450,
+            treeAlign: 'right' as const,
+            ribbonStyle: 'goldRibbon' as const,
+            particleCount: 240,
+            glowIntensity: 1.1,
           }}
         />
       </Folder>

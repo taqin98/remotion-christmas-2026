@@ -1,4 +1,4 @@
-# Checklist Proyek Christmas 2026 & New Year 2027 (8 Niche · 24 Master · 144 Klip · 288 Listing)
+# Checklist Proyek Christmas 2026 & New Year 2027 (9 Niche · 29 Master · 174 Klip · 348 Listing)
 
 Progres pengerjaan `remotion-christmas-2026`. Strategi eksekusi disusun agar **Niche 1 (`2027`) + Niche 2 (Holiday Overlays)** selesai dan langsung di-upload paling awal guna mengejar momentum puncak Desember 2026.
 
@@ -17,7 +17,8 @@ Progres pengerjaan `remotion-christmas-2026`. Strategi eksekusi disusun agar **N
 | Niche 6 — Stage LED & `2027` Party VJ Loops (`M16`–`M18`) | 18 klip | `[x]` Kode & visual check selesai |
 | Niche 7 — Cozy Winter, Aurora & Embers (`M19`–`M21`) | 18 klip | `[x]` Kode & visual check selesai |
 | Niche 8 — Luxury Champagne, Silk & Candlelight (`M22`–`M24`) | 18 klip | `[x]` Kode & visual check selesai |
-| Sync ke MacBook Pro M1, Full 4K Render, QA & Upload | 144 klip | `[ ]` Belum dikerjakan |
+| Niche 9 — Hanging Ornaments, Curtain Lights & Spiral Tree (`M25`–`M29`) | 30 klip | `[x]` Kode & visual check selesai |
+| Sync ke MacBook Pro M1, Full 4K Render, QA & Upload | 174 klip | `[ ]` Belum dikerjakan |
 
 ---
 
@@ -38,16 +39,18 @@ Progres pengerjaan `remotion-christmas-2026`. Strategi eksekusi disusun agar **N
 - [x] **Niche 7 — Cozy Winter, Aurora & Embers (`M19`–`M21`, 18 klip)**: `AuroraSnowMaster.tsx`, `EmberGlowMaster.tsx`, `WinterNightSkyMaster.tsx` terverifikasi `typecheck`, still check visual, & `render:dry --niche=7`.
 - [x] **Niche 8 — Luxury Champagne, Silk & Candlelight (`M22`–`M24`, 18 klip)**: `ChampagneCausticsMaster.tsx`, `VelvetSilkMaster.tsx`, `StarlightOrbsMaster.tsx` terverifikasi `typecheck`, still check visual, full `export:csv`, & `render:dry` (seluruh `144` klip).
 
+- [x] **Niche 9 — Hanging Ornaments, Curtain Lights & Spiral Tree (`M25`–`M29`, 30 klip)**: Terpasang `HangingStarsMaster.tsx`, `HangingSnowflakesMaster.tsx`, `HangingBaublesMaster.tsx`, `FairyLightCurtainMaster.tsx`, dan `GoldenSpiralTreeMaster.tsx` (`174` klip / `348` listing) terverifikasi `typecheck`, `export:csv`, `render:dry --niche=9`, & still check visual.
+
 ---
 
 ## 2. Belum Dikerjakan (`[ ]`)
 
 ### 2.1 Render Batch 4K per Niche (MacBook Pro M1)
 - [ ] Render Niche 1 & 2 dulu (`node scripts/render-batch.mjs --niche=1 --skip-existing` & `--niche=2`) lalu langsung upload batch pertama.
-- [ ] Render Niche 3–8 secara bertahap (`--niche=3` s/d `--niche=8`).
+- [ ] Render Niche 3–9 secara bertahap (`--niche=3` s/d `--niche=9`).
 
 ### 2.2 QA & Upload ke Microstock Agency
 - [ ] Uji loop seamless 4K, transparansi `_alp.mov` (Niche 2 & 5), dan chroma key `#00FF00` (`_gs.mp4`).
-- [ ] Upload `144` klip + `dist/metadata/adobe_stock_upload.csv` ke **Adobe Stock** (`144` listing).
-- [ ] Upload `144` klip + `dist/metadata/shutterstock_upload.csv` ke **Shutterstock** (`144` listing).
+- [ ] Upload `174` klip + `dist/metadata/adobe_stock_upload.csv` ke **Adobe Stock** (`174` listing).
+- [ ] Upload `174` klip + `dist/metadata/shutterstock_upload.csv` ke **Shutterstock** (`174` listing).
 
